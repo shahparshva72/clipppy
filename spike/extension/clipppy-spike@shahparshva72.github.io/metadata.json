@@ -1,0 +1,8 @@
+{
+  "uuid": "clipppy-spike@shahparshva72.github.io",
+  "name": "Clipppy Spike",
+  "description": "Phase 0 spike: clipboard capture over D-Bus",
+  "shell-version": ["47", "48", "49", "50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.clipppy-spike",
+  "url": "https://github.com/shahparshva72/clipppy"
+}

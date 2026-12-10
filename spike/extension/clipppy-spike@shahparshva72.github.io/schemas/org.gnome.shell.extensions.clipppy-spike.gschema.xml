@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.clipppy-spike" path="/org/gnome/shell/extensions/clipppy-spike/">
+    <key name="toggle-history" type="as">
+      <default><![CDATA[['<Super><Shift>v']]]></default>
+      <summary>Shortcut to open the clipboard history</summary>
+    </key>
+  </schema>
+</schemalist>
